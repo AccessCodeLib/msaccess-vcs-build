@@ -210,6 +210,7 @@ Write-Host "Config $fullPath"
 try {
     
     $access = New-Object -ComObject Access.Application
+    $access.Visible = $true
     $access.OpenCurrentDatabase($fullPath)
 
 # Pre-compile step: module/reference removal needs an editable .accdb (VBA cannot be
